@@ -1,0 +1,28 @@
+{
+  "name": "workshop-intro-backend-banksajt",
+  "version": "1.0.0",
+  "description": "Workshop: Introduktion backend med Node.js, Express och PostgreSQL",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "@types/pg": "^8.11.11",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "pg": "^8.13.1"
+  }
+}
